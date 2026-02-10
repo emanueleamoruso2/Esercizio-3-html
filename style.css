@@ -1,0 +1,33 @@
+* {
+font-family: "SN Pro", sans-serif;
+font-optical-sizing: auto;
+font-weight: 300;
+font-style: normal;
+}
+
+h1,h2,h3,h4{
+font-family: "Electrolize", sans-serif;
+font-weight: 400;
+font-style: normal;
+color:rgb(255,20,20)
+}
+
+article > p{
+background-color: rgba(0, 160, 0, 0.185);
+}
+
+article > p:hover{
+background-color: greenyellow;
+}
+
+.background{
+min-height: 75vh;
+width:fit-content;
+background-image: url(https://picsum.photos/1800);
+background-size:cover;
+background-repeat: no-repeat;
+background-position: 50%;
+color: rgb(8, 98, 158);
+font-size: 50px;
+background-attachment: fixed;
+}
